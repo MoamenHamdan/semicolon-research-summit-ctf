@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "project": {"name": "semicolon-research-summit-ctf", "productType": "security training web application", "stack": ["Python", "aiohttp", "CSS"]},
+  "design": {"colorMode": "dark", "colors": {"canvas": "#07100f", "surface": "#0d1b19", "accent": "#b7fa57", "ink": "#edf6ef", "muted": "#98aaa2"}, "typography": {"display": "Arial, sans-serif", "body": "Arial, sans-serif"}, "spacing": {"base": "8px"}, "radius": {"card": "16px"}, "density": "comfortable"},
+  "components": {"installed": [], "preferredPrimitives": ["semantic navigation", "responsive data tables", "accessible forms", "status chips"]},
+  "constraints": {"must": ["Semicolon-inspired restrained dark interface", "keyboard-visible focus", "responsive down to mobile"], "avoid": ["decorative gradients", "challenge labels in student UI", "excessive glass effects"]},
+  "decisions": ["Use a dark research-operations dashboard with acid-lime accents, outlined panels, and evidence-led information density."]
+}

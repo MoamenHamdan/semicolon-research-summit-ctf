@@ -1,0 +1,4 @@
+.env
+semicolon-research-flags.json
+__pycache__/
+.pytest_cache/

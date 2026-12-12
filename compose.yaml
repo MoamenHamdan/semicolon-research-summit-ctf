@@ -1,0 +1,16 @@
+services:
+  summit:
+    build: .
+    env_file: .env
+    command: python app.py
+    ports:
+      - "8090:8090"
+    restart: unless-stopped
+
+  operations-console:
+    build: .
+    env_file: .env
+    command: python admin.py
+    ports:
+      - "9090:9090"
+    restart: unless-stopped
