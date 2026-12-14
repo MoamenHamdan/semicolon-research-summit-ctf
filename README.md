@@ -36,4 +36,10 @@ set -a; source .env; set +a
 /tmp/research-summit-venv/bin/python test_lab.py
 ```
 
-The verification script checks the 11 intended challenge routes without printing their flag values.
+The verification script checks all 16 intended challenge routes without printing their flag values.
+
+## Student walkthrough
+
+After the event, the complete student-facing explanation is available in
+[`STUDENT_WALKTHROUGH.md`](STUDENT_WALKTHROUGH.md). It contains the route-discovery
+evidence, concepts, and lab-only solution paths without generated flag values.
